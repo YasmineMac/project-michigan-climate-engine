@@ -1,0 +1,6 @@
+city,city_ascii,lat,lng,country,iso2,iso3,admin_name,capital,population,id,region,temperature_range,precipitation,humidity,solar_radiation,heating_degree_days
+Istaravshan,Istaravshan,39.9108,69.0064,Tajikistan,TJ,TJK,Sughd,minor,64300.0,1762380072,Asia_Oceania,63.7,565.6999999999999,51.07111872146119,17.142849315068496,2310.95
+Shetou,Shetou,23.9167,120.6,Taiwan,TW,TWN,Changhua,,40352.0,1158243856,Asia_Oceania,30.4,2509.1,78.79337899543378,17.96956164383562,87.0
+Ústí nad Labem,Usti nad Labem,50.6592,14.0417,Czechia,CZ,CZE,Ústecký Kraj,admin,90866.0,1203734193,Europe_Africa_MiddleEast,44.5,713.3,76.41004566210046,12.071616438356163,2786.2
+Örebro,Orebro,59.2669,15.1965,Sweden,SE,SWE,Örebro,admin,128658.0,1752223019,Europe_Africa_MiddleEast,42.8,858.7,76.91746575342465,10.245068493150686,3978.05
+Maulavi Bāzār,Maulavi Bazar,24.4,91.76,Bangladesh,BD,BGD,Sylhet,,68303.0,1050743879,Asia_Oceania,30.3,2409.3,79.05844748858448,16.190301369863015,16.299999999999997

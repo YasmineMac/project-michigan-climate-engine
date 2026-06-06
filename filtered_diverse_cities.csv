@@ -1,0 +1,167 @@
+city,city_ascii,lat,lng,country,iso2,iso3,admin_name,capital,population,id,region
+Istaravshan,Istaravshan,39.9108,69.0064,Tajikistan,TJ,TJK,Sughd,minor,64300.0,1762380072,Asia_Oceania
+Shetou,Shetou,23.9167,120.6,Taiwan,TW,TWN,Changhua,,40352.0,1158243856,Asia_Oceania
+Ústí nad Labem,Usti nad Labem,50.6592,14.0417,Czechia,CZ,CZE,Ústecký Kraj,admin,90866.0,1203734193,Europe_Africa_MiddleEast
+Örebro,Orebro,59.2669,15.1965,Sweden,SE,SWE,Örebro,admin,128658.0,1752223019,Europe_Africa_MiddleEast
+Maulavi Bāzār,Maulavi Bazar,24.4,91.76,Bangladesh,BD,BGD,Sylhet,,68303.0,1050743879,Asia_Oceania
+Oshawa,Oshawa,43.9,-78.85,Canada,CA,CAN,Ontario,,335949.0,1124541904,Americas
+Offenburg,Offenburg,48.4708,7.9408,Germany,DE,DEU,Baden-Württemberg,minor,62195.0,1276214401,Europe_Africa_MiddleEast
+Sefrou,Sefrou,33.83,-4.83,Morocco,MA,MAR,Fès-Meknès,,86903.0,1504820285,Europe_Africa_MiddleEast
+Kičevo,Kicevo,41.5142,20.9631,North Macedonia,MK,MKD,Kičevo,admin,23428.0,1807895120,Europe_Africa_MiddleEast
+Felgueiras,Felgueiras,41.3667,-8.2,Portugal,PT,PRT,Porto,minor,58065.0,1620928002,Europe_Africa_MiddleEast
+Bhāngar,Bhangar,22.58,88.42,India,IN,IND,West Bengal,,632107.0,1356177796,Asia_Oceania
+Kamirenjaku,Kamirenjaku,35.6836,139.5595,Japan,JP,JPN,Tōkyō,,194460.0,1392889022,Asia_Oceania
+Thessaloníki,Thessaloniki,40.6403,22.9356,Greece,GR,GRC,Kentrikí Makedonía,admin,802572.0,1300397999,Europe_Africa_MiddleEast
+El Pueblito,El Pueblito,20.48,-100.43,Mexico,MX,MEX,Querétaro,minor,115264.0,1484084843,Americas
+Mykolaiv,Mykolaiv,46.975,31.995,Ukraine,UA,UKR,Mykolaivska Oblast,admin,470011.0,1804398395,Europe_Africa_MiddleEast
+Sétif,Setif,36.19,5.41,Algeria,DZ,DZA,Sétif,admin,288461.0,1012981116,Europe_Africa_MiddleEast
+Álimos,Alimos,37.9103,23.7236,Greece,GR,GRC,Attikí,minor,43174.0,1300088630,Europe_Africa_MiddleEast
+La Lisa,La Lisa,23.0247,-82.4631,Cuba,CU,CUB,La Habana,,147415.0,1192000809,Americas
+Pomezia,Pomezia,41.6693,12.5021,Italy,IT,ITA,Lazio,,64119.0,1380470415,Europe_Africa_MiddleEast
+Hamamatsu,Hamamatsu,34.7109,137.7262,Japan,JP,JPN,Shizuoka,,788211.0,1392174500,Asia_Oceania
+Hemel Hempstead,Hemel Hempstead,51.7526,-0.4692,United Kingdom,GB,GBR,Hertfordshire,,94932.0,1826374836,Europe_Africa_MiddleEast
+Gorakhpur,Gorakhpur,26.7611,83.3667,India,IN,IND,Uttar Pradesh,,673446.0,1356190221,Asia_Oceania
+Ulsan,Ulsan,35.55,129.3167,"Korea, South",KR,KOR,Ulsan,admin,1127553.0,1410134602,Asia_Oceania
+St. Louis,St. Louis,38.6359,-90.2451,United States,US,USA,Missouri,,2129918.0,1840001651,Americas
+Az̧ Z̧āhirīyah,Az Zahiriyah,31.4076,34.9723,West Bank,XW,XWB,,,41541.0,1934407195,Europe_Africa_MiddleEast
+Vezirköprü,Vezirkopru,41.1436,35.4547,Turkey,TR,TUR,Samsun,minor,95569.0,1792653075,Europe_Africa_MiddleEast
+Ölgiy,Olgiy,48.9656,89.9632,Mongolia,MN,MNG,Bayan-Ölgiy,admin,40564.0,1496290857,Asia_Oceania
+Hòa Bình,Hoa Binh,20.8175,105.3375,Vietnam,VN,VNM,Hòa Bình,admin,121309.0,1704237072,Asia_Oceania
+Zama,Zama,35.4886,139.4076,Japan,JP,JPN,Kanagawa,,130753.0,1392313741,Asia_Oceania
+Xinyuan,Xinyuan,22.5149,120.447,Taiwan,TW,TWN,Pingtung,,31809.0,1158820437,Asia_Oceania
+Camagüey,Camaguey,21.3786,-77.9186,Cuba,CU,CUB,Camagüey,admin,321992.0,1192667983,Americas
+Feldkirch,Feldkirch,47.2381,9.5983,Austria,AT,AUT,Vorarlberg,,36708.0,1040999967,Europe_Africa_MiddleEast
+Caldas da Rainha,Caldas da Rainha,39.4069,-9.1363,Portugal,PT,PRT,Leiria,minor,51729.0,1620164622,Europe_Africa_MiddleEast
+Ciudad de Ceuta,Ciudad de Ceuta,35.8867,-5.3,Spain,ES,ESP,Ceuta,,83595.0,1724324416,Europe_Africa_MiddleEast
+Líšeň,Lisen,49.2075,16.6861,Czechia,CZ,CZE,Jihomoravský Kraj,,26266.0,1203926697,Europe_Africa_MiddleEast
+Quanzhou,Quanzhou,24.9139,118.5858,China,CN,CHN,Fujian,minor,8782285.0,1156829655,Asia_Oceania
+M.Ə. Rəsulzadə,M.A. Rasulzada,40.4344,49.8336,Azerbaijan,AZ,AZE,Bakı,,51800.0,1031204213,Europe_Africa_MiddleEast
+Bayonne,Bayonne,43.4925,-1.4764,France,FR,FRA,Nouvelle-Aquitaine,minor,54306.0,1250223048,Europe_Africa_MiddleEast
+Ben Guerir,Ben Guerir,32.23,-7.95,Morocco,MA,MAR,Marrakech-Safi,,114872.0,1504909564,Europe_Africa_MiddleEast
+Pärnu,Parnu,58.3844,24.4989,Estonia,EE,EST,Pärnu,admin,41520.0,1233955054,Europe_Africa_MiddleEast
+Tomakomai,Tomakomai,42.6341,141.6055,Japan,JP,JPN,Hokkaidō,,170223.0,1392999977,Asia_Oceania
+Surgut,Surgut,61.25,73.4333,Russia,RU,RUS,Khanty-Mansiyskiy Avtonomnyy Okrug-Yugra,minor,420347.0,1643007475,Asia_Oceania
+Oleśnica,Olesnica,51.2128,17.3831,Poland,PL,POL,Dolnośląskie,minor,35856.0,1616255385,Europe_Africa_MiddleEast
+Al Qanāţir al Khayrīyah,Al Qanatir al Khayriyah,30.1933,31.1369,Egypt,EG,EGY,Al Qalyūbīyah,,85958.0,1818522312,Europe_Africa_MiddleEast
+Chenab Nagar,Chenab Nagar,31.75,72.9167,Pakistan,PK,PAK,Punjab,,70000.0,1586549514,Asia_Oceania
+Huwei,Huwei,23.72,120.435,Taiwan,TW,TWN,Yunlin,,71452.0,1158896051,Asia_Oceania
+Birāṭnagar,Biratnagar,26.4833,87.2833,Nepal,NP,NPL,Province Number One,admin,242548.0,1524520011,Asia_Oceania
+Khāsh,Khash,28.2211,61.2158,Iran,IR,IRN,Sīstān va Balūchestān,minor,56584.0,1364052913,Asia_Oceania
+Sheffield,Sheffield,53.3808,-1.4703,United Kingdom,GB,GBR,Sheffield,,518090.0,1826289852,Europe_Africa_MiddleEast
+Saint-Maur-des-Fossés,Saint-Maur-des-Fosses,48.8025,2.4856,France,FR,FRA,Île-de-France,,76572.0,1250687119,Europe_Africa_MiddleEast
+Sint-Truiden,Sint-Truiden,50.8156,5.1868,Belgium,BE,BEL,Flanders,,40672.0,1056944500,Europe_Africa_MiddleEast
+Gibara,Gibara,21.1077,-76.1324,Cuba,CU,CUB,Holguín,minor,71126.0,1192391794,Americas
+Novosibirsk,Novosibirsk,55.0333,82.9167,Russia,RU,RUS,Novosibirskaya Oblast’,admin,1637266.0,1643399240,Asia_Oceania
+Ra’s al Khaymah,Ra's al Khaymah,25.7851,55.9479,United Arab Emirates,AE,ARE,Ra’s al Khaymah,admin,115949.0,1784053892,Europe_Africa_MiddleEast
+‘Ayn al ‘Arab,`Ayn al `Arab,36.891,38.3536,Syria,SY,SYR,Ḩalab,minor,44821.0,1760764004,Europe_Africa_MiddleEast
+San Francisco,San Francisco,37.7558,-122.4449,United States,US,USA,California,,3417736.0,1840021543,Americas
+Sīkar,Sikar,27.6119,75.1397,India,IN,IND,Rājasthān,,359293.0,1356163729,Asia_Oceania
+Komárno,Komarno,47.7633,18.1283,Slovakia,SK,SVK,Nitra,,31560.0,1703927453,Europe_Africa_MiddleEast
+Câmara de Lobos,Camara de Lobos,32.65,-16.9667,Portugal,PT,PRT,Madeira,,35666.0,1620560549,Europe_Africa_MiddleEast
+Taganrog,Taganrog,47.2333,38.9,Russia,RU,RUS,Rostovskaya Oblast’,,240055.0,1643228316,Europe_Africa_MiddleEast
+Richmond Hill,Richmond Hill,43.8667,-79.4333,Canada,CA,CAN,Ontario,,202022.0,1124364273,Americas
+Kanpur,Kanpur,24.285,72.6933,India,IN,IND,Gujarāt,,5230000.0,1356728485,Asia_Oceania
+Tudela,Tudela,42.0653,-1.6067,Spain,ES,ESP,Navarre,,38903.0,1724338927,Europe_Africa_MiddleEast
+Sumy,Sumy,50.9067,34.7992,Ukraine,UA,UKR,Sumska Oblast,admin,265758.0,1804489982,Europe_Africa_MiddleEast
+Saanich,Saanich,48.484,-123.381,Canada,CA,CAN,British Columbia,,117735.0,1124000949,Americas
+La Roche-sur-Yon,La Roche-sur-Yon,46.6697,-1.4278,France,FR,FRA,Pays de la Loire,minor,54849.0,1250977109,Europe_Africa_MiddleEast
+Jena,Jena,50.9272,11.5864,Germany,DE,DEU,Thuringia,minor,110791.0,1276659978,Europe_Africa_MiddleEast
+San Antonio,San Antonio,29.4632,-98.5238,United States,US,USA,Texas,,2096390.0,1840022220,Americas
+Stargard Szczeciński,Stargard Szczecinski,53.3387,15.0448,Poland,PL,POL,Zachodniopomorskie,minor,67348.0,1616480646,Europe_Africa_MiddleEast
+Voluntari,Voluntari,44.4925,26.1914,Romania,RO,ROU,Bucureşti,,47366.0,1642832091,Europe_Africa_MiddleEast
+Chengdu,Chengdu,30.66,104.0633,China,CN,CHN,Sichuan,admin,20937757.0,1156421555,Asia_Oceania
+Paghmān,Paghman,34.5833,68.95,Afghanistan,AF,AFG,Kābul,,49157.0,1004474181,Asia_Oceania
+Manfredonia,Manfredonia,41.6333,15.9167,Italy,IT,ITA,Puglia,,53902.0,1380398261,Europe_Africa_MiddleEast
+Berrouaghia,Berrouaghia,36.1333,2.9167,Algeria,DZ,DZA,Médéa,,118678.0,1012339303,Europe_Africa_MiddleEast
+Almada,Almada,38.6803,-9.1583,Portugal,PT,PRT,Setúbal,minor,177238.0,1620388276,Europe_Africa_MiddleEast
+Ongjang,Ongjang,37.9683,125.3894,"Korea, North",KP,PRK,Hwangnam,,69195.0,1408848418,Asia_Oceania
+Chita,Chita,52.0334,113.5009,Russia,RU,RUS,Zabaykal’skiy Kray,admin,337063.0,1643036673,Asia_Oceania
+Nassau,Nassau,25.0781,-77.3386,"Bahamas, The",BS,BHS,,primary,227940.0,1044318561,Americas
+Douar Olad. Salem,Douar Olad. Salem,32.8739,-8.8589,Morocco,MA,MAR,Casablanca-Settat,,27895.0,1504813232,Europe_Africa_MiddleEast
+San Nicolás de los Garza,San Nicolas de los Garza,25.7555,-100.2896,Mexico,MX,MEX,Nuevo León,minor,443273.0,1484264138,Americas
+Bratislava,Bratislava,48.1447,17.1128,Slovakia,SK,SVK,Bratislava,primary,480902.0,1703195001,Europe_Africa_MiddleEast
+Al Majma‘ah,Al Majma`ah,25.9039,45.3456,Saudi Arabia,SA,SAU,Ar Riyāḑ,,47743.0,1682506946,Europe_Africa_MiddleEast
+Tonghae,Tonghae,37.5439,129.1069,"Korea, South",KR,KOR,Gangwon,,87724.0,1410110371,Asia_Oceania
+Daharki,Daharki,28.0503,69.6981,Pakistan,PK,PAK,Sindh,,90177.0,1586498575,Asia_Oceania
+Pākdasht,Pakdasht,35.4786,51.6833,Iran,IR,IRN,Tehrān,minor,236319.0,1364370088,Europe_Africa_MiddleEast
+Dübendorf,Dubendorf,47.3981,8.6194,Switzerland,CH,CHE,Zürich,,28002.0,1756017706,Europe_Africa_MiddleEast
+Galway,Galway,53.2719,-9.0488,Ireland,IE,IRL,Galway,admin,83456.0,1372499968,Europe_Africa_MiddleEast
+Gummersbach,Gummersbach,51.0333,7.5667,Germany,DE,DEU,North Rhine-Westphalia,minor,51845.0,1276576027,Europe_Africa_MiddleEast
+Edremit,Edremit,39.5961,27.0244,Turkey,TR,TUR,Balıkesir,minor,24115.0,1792678708,Europe_Africa_MiddleEast
+Sidi Khaled,Sidi Khaled,34.3833,4.9833,Algeria,DZ,DZA,Biskra,,38987.0,1012596640,Europe_Africa_MiddleEast
+Abbotsford,Abbotsford,49.05,-122.3167,Canada,CA,CAN,British Columbia,,153524.0,1124808029,Americas
+Ejmiatsin,Ejmiatsin,40.1728,44.2925,Armenia,AM,ARM,Armavir,minor,46540.0,1051214432,Europe_Africa_MiddleEast
+Al ‘Āmirāt,Al `Amirat,23.5242,58.4989,Oman,OM,OMN,Masqaţ,,121103.0,1512675854,Europe_Africa_MiddleEast
+Schwerin,Schwerin,53.6289,11.415,Germany,DE,DEU,Mecklenburg-Western Pomerania,admin,98733.0,1276221707,Europe_Africa_MiddleEast
+Nicosia,Nicosia,35.1725,33.365,Cyprus,CY,CYP,Lefkosía,primary,256119.0,1196944155,Europe_Africa_MiddleEast
+Kennedy Town,Kennedy Town,22.28,114.125,Hong Kong,HK,HKG,,,54000.0,1344000050,Asia_Oceania
+Karlovac,Karlovac,45.4931,15.5558,Croatia,HR,HRV,Karlovačka Županija,,49377.0,1191999405,Europe_Africa_MiddleEast
+Grodzisk Mazowiecki,Grodzisk Mazowiecki,52.1089,20.625,Poland,PL,POL,Mazowieckie,minor,33708.0,1616204400,Europe_Africa_MiddleEast
+Navojoa,Navojoa,27.0817,-109.4456,Mexico,MX,MEX,Sonora,minor,120926.0,1484166303,Americas
+Dirāi,Dirai,24.7883,91.3542,Bangladesh,BD,BGD,Sylhet,,22680.0,1050293603,Asia_Oceania
+Lustenau,Lustenau,47.4271,9.6711,Austria,AT,AUT,Vorarlberg,,24603.0,1040745157,Europe_Africa_MiddleEast
+Chak Jhumra,Chak Jhumra,31.5694,73.1839,Pakistan,PK,PAK,Punjab,,60131.0,1586091428,Asia_Oceania
+Nakhodka,Nakhodka,42.8167,132.8833,Russia,RU,RUS,Primorskiy Kray,minor,133859.0,1643144321,Asia_Oceania
+Yangzhou,Yangzhou,32.3912,119.4363,China,CN,CHN,Jiangsu,,4559797.0,1156818601,Asia_Oceania
+Speyer,Speyer,49.3166,8.4336,Germany,DE,DEU,Rhineland-Palatinate,minor,51203.0,1276684984,Europe_Africa_MiddleEast
+Zhengzhou,Zhengzhou,34.7492,113.6605,China,CN,CHN,Henan,admin,5621594.0,1156183137,Asia_Oceania
+Pitou,Pitou,23.8775,120.4706,Taiwan,TW,TWN,Changhua,,28021.0,1158054057,Asia_Oceania
+Kawashiri,Kawashiri,34.8794,135.4092,Japan,JP,JPN,Ōsaka,,152076.0,1392471189,Asia_Oceania
+‘Unayzah,`Unayzah,26.084,43.994,Saudi Arabia,SA,SAU,Al Qaşīm,,250000.0,1682546519,Europe_Africa_MiddleEast
+El Puerto de Santa María,El Puerto de Santa Maria,36.6015,-6.2381,Spain,ES,ESP,Andalusia,,89983.0,1724087455,Europe_Africa_MiddleEast
+Vitry-sur-Seine,Vitry-sur-Seine,48.7875,2.3928,France,FR,FRA,Île-de-France,,93963.0,1250115605,Europe_Africa_MiddleEast
+Venice,Venice,45.4397,12.3319,Italy,IT,ITA,Veneto,admin,250369.0,1380660414,Europe_Africa_MiddleEast
+Ciudad Acuña,Ciudad Acuna,29.3188,-100.9465,Mexico,MX,MEX,Coahuila,minor,160225.0,1484828397,Americas
+Daegu,Daegu,35.8717,128.6017,"Korea, South",KR,KOR,Daegu,admin,2444412.0,1410095252,Asia_Oceania
+Semnān,Semnan,35.5833,53.3833,Iran,IR,IRN,Semnān,admin,185129.0,1364417512,Europe_Africa_MiddleEast
+Rotherham,Rotherham,53.43,-1.357,United Kingdom,GB,GBR,Rotherham,,109691.0,1826763937,Europe_Africa_MiddleEast
+Marhanets,Marhanets,47.648,34.6167,Ukraine,UA,UKR,Dnipropetrovska Oblast,minor,44980.0,1804303283,Europe_Africa_MiddleEast
+Vranje,Vranje,42.5542,21.8972,Serbia,RS,SRB,Pcinjski,admin,55214.0,1688474456,Europe_Africa_MiddleEast
+Hoorn,Hoorn,52.6425,5.0597,Netherlands,NL,NLD,Noord-Holland,minor,76074.0,1528487371,Europe_Africa_MiddleEast
+Hassi Bahbah,Hassi Bahbah,35.0708,3.0297,Algeria,DZ,DZA,Djelfa,,86421.0,1012120396,Europe_Africa_MiddleEast
+Khānah Sūr,Khanah Sur,36.4731,41.6161,Iraq,IQ,IRQ,Nīnawá,,31161.0,1368503455,Europe_Africa_MiddleEast
+Qarataū,Qaratau,43.1667,70.4667,Kazakhstan,KZ,KAZ,Zhambyl,minor,30204.0,1398932329,Asia_Oceania
+Keratsíni,Keratsini,37.9667,23.6167,Greece,GR,GRC,Attikí,minor,78474.0,1300341321,Europe_Africa_MiddleEast
+Queens,Queens,40.7498,-73.7976,United States,US,USA,New York,,2405464.0,1840034002,Americas
+Bourdoud,Bourdoud,34.5922,-4.5492,Morocco,MA,MAR,Fès-Meknès,,24823.0,1504015338,Europe_Africa_MiddleEast
+Farāh,Farah,32.3436,62.1194,Afghanistan,AF,AFG,Farāh,admin,54000.0,1004523791,Asia_Oceania
+Lille,Lille,50.6319,3.0575,France,FR,FRA,Hauts-de-France,admin,1063491.0,1250071961,Europe_Africa_MiddleEast
+Gyumri,Gyumri,40.7833,43.8333,Armenia,AM,ARM,Shirak,admin,121976.0,1051341374,Europe_Africa_MiddleEast
+Zhetisay,Zhetisay,40.7753,68.3272,Kazakhstan,KZ,KAZ,Türkistan,minor,36494.0,1398994827,Asia_Oceania
+Guadalupe,Guadalupe,25.6716,-100.2145,Mexico,MX,MEX,Nuevo León,minor,691931.0,1484002410,Americas
+San Vicente de Baracaldo,San Vicente de Baracaldo,43.2972,-2.9917,Spain,ES,ESP,Basque Country,,102986.0,1724451934,Europe_Africa_MiddleEast
+Brzeg,Brzeg,50.8667,17.4667,Poland,PL,POL,Opolskie,minor,34492.0,1616000502,Europe_Africa_MiddleEast
+Khawr Fakkān,Khawr Fakkan,25.3392,56.3561,United Arab Emirates,AE,ARE,Ash Shāriqah,,39151.0,1784935461,Europe_Africa_MiddleEast
+Sarny,Sarny,51.3269,26.6331,Ukraine,UA,UKR,Rivnenska Oblast,minor,28626.0,1804767369,Europe_Africa_MiddleEast
+Gateshead,Gateshead,54.9556,-1.6,United Kingdom,GB,GBR,Gateshead,,120046.0,1826635849,Europe_Africa_MiddleEast
+Peristéri,Peristeri,38.0167,23.6833,Greece,GR,GRC,Attikí,minor,133630.0,1300302779,Europe_Africa_MiddleEast
+Caltanissetta,Caltanissetta,37.4915,14.0624,Italy,IT,ITA,Sicilia,minor,58532.0,1380274368,Europe_Africa_MiddleEast
+Kerch,Kerch,45.3508,36.4686,Ukraine,UA,UKR,"Krym, Avtonomna Respublika",minor,149566.0,1804437456,Europe_Africa_MiddleEast
+Ashtown,Ashtown,53.3754,-6.3326,Ireland,IE,IRL,Dublin,,22740.0,1372691515,Europe_Africa_MiddleEast
+Munch’ŏn,Munch'on,39.259,127.356,"Korea, North",KP,PRK,Kangwŏn,,122934.0,1408134393,Asia_Oceania
+Livorno,Livorno,43.55,10.3167,Italy,IT,ITA,Tuscany,minor,152914.0,1380159305,Europe_Africa_MiddleEast
+Madīnat as Sādāt,Madinat as Sadat,30.4182,30.5747,Egypt,EG,EGY,Al Buḩayrah,,79000.0,1818951142,Europe_Africa_MiddleEast
+Samarkand,Samarkand,39.6547,66.9758,Uzbekistan,UZ,UZB,Samarqand,admin,546303.0,1860388706,Asia_Oceania
+Angren,Angren,41.0167,70.1333,Uzbekistan,UZ,UZB,Toshkent,,126962.0,1860045958,Asia_Oceania
+Birkirkara,Birkirkara,35.9,14.4667,Malta,MT,MLT,Birkirkara,admin,24356.0,1470754290,Europe_Africa_MiddleEast
+Albufeira,Albufeira,37.0889,-8.2511,Portugal,PT,PRT,Faro,minor,44158.0,1620078404,Europe_Africa_MiddleEast
+St. Catharines,St. Catharines,43.1833,-79.2333,Canada,CA,CAN,Ontario,,242460.0,1124140229,Americas
+Brunssum,Brunssum,50.95,5.9667,Netherlands,NL,NLD,Limburg,minor,27670.0,1528862260,Europe_Africa_MiddleEast
+Qingdao,Qingdao,36.1167,120.4,China,CN,CHN,Shandong,minor,10071722.0,1156112588,Asia_Oceania
+Bahawalnagar,Bahawalnagar,29.9944,73.2536,Pakistan,PK,PAK,Punjab,minor,141935.0,1586152082,Asia_Oceania
+Koropí,Koropi,37.9,23.8733,Greece,GR,GRC,Attikí,minor,30817.0,1300178029,Europe_Africa_MiddleEast
+El Puerto,El Puerto,39.6575,-0.22,Spain,ES,ESP,Valencia,,43663.0,1724846097,Europe_Africa_MiddleEast
+Munsan,Munsan,37.8529,126.7848,"Korea, South",KR,KOR,Gyeonggi,,28880.0,1410851571,Asia_Oceania
+Bhairāhawā,Bhairahawa,27.5,83.45,Nepal,NP,NPL,Lumbinī,minor,63483.0,1524444140,Asia_Oceania
+Basirpur,Basirpur,30.5806,73.8389,Pakistan,PK,PAK,Punjab,,65541.0,1586969136,Asia_Oceania
+Santa Lucía,Santa Lucia,21.0313,-75.9907,Cuba,CU,CUB,Holguín,minor,53408.0,1192060859,Americas
+Azrou,Azrou,33.4344,-5.2213,Morocco,MA,MAR,Fès-Meknès,,81350.0,1504585311,Europe_Africa_MiddleEast
+Hammersmith,Hammersmith,51.4928,-0.2229,United Kingdom,GB,GBR,Hammersmith and Fulham,,95996.0,1826090130,Europe_Africa_MiddleEast
+Weert,Weert,51.251,5.709,Netherlands,NL,NLD,Limburg,minor,50011.0,1528448216,Europe_Africa_MiddleEast
+Koprivnica,Koprivnica,46.15,16.8167,Croatia,HR,HRV,Koprivničko-Križevačka Županija,admin,22262.0,1191924250,Europe_Africa_MiddleEast
+Premnagar,Premnagar,30.3331,77.9608,India,IN,IND,Uttarākhand,,574840.0,1356476858,Asia_Oceania
+Wałbrzych,Walbrzych,50.7667,16.2833,Poland,PL,POL,Dolnośląskie,minor,104401.0,1616162263,Europe_Africa_MiddleEast
+Meskiana,Meskiana,35.6277,7.6669,Algeria,DZ,DZA,Oum el Bouaghi,,60000.0,1012831860,Europe_Africa_MiddleEast
+El Paso,El Paso,31.8476,-106.43,United States,US,USA,Texas,,866309.0,1840023252,Americas
+Florida,Florida,21.5294,-78.2228,Cuba,CU,CUB,Camagüey,minor,71676.0,1192766774,Americas
+Kazanlak,Kazanlak,42.617,25.4,Bulgaria,BG,BGR,Stara Zagora,,63529.0,1100673552,Europe_Africa_MiddleEast

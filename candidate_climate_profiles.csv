@@ -1,0 +1,167 @@
+city,city_ascii,lat,lng,country,iso2,iso3,admin_name,capital,population,id,region,temperature_range,precipitation,humidity,solar_radiation,heating_degree_days,climate_zone,biome
+Istaravshan,Istaravshan,39.9108,69.0064,Tajikistan,TJ,TJK,Sughd,minor,64300.0,1762380072,Asia_Oceania,63.7,565.6999999999999,51.07111872146119,17.142849315068496,2310.95,Dsa,mediterranean_shrubland
+Shetou,Shetou,23.9167,120.6,Taiwan,TW,TWN,Changhua,,40352.0,1158243856,Asia_Oceania,30.4,2509.1,78.79337899543378,17.96956164383562,87.0,Cwa,tropical_rainforest
+Ústí nad Labem,Usti nad Labem,50.6592,14.0417,Czechia,CZ,CZE,Ústecký Kraj,admin,90866.0,1203734193,Europe_Africa_MiddleEast,44.5,713.3,76.41004566210046,12.071616438356163,2786.2,Csb,mediterranean_shrubland
+Örebro,Orebro,59.2669,15.1965,Sweden,SE,SWE,Örebro,admin,128658.0,1752223019,Europe_Africa_MiddleEast,42.8,858.7,76.91746575342465,10.245068493150686,3978.05,Dsb,temperate_forest
+Maulavi Bāzār,Maulavi Bazar,24.4,91.76,Bangladesh,BD,BGD,Sylhet,,68303.0,1050743879,Asia_Oceania,30.3,2409.3,79.05844748858448,16.190301369863015,16.299999999999997,Aw,tropical_rainforest
+Oshawa,Oshawa,43.9,-78.85,Canada,CA,CAN,Ontario,,335949.0,1124541904,Americas,54.0,940.6,74.9593607305936,14.168520547945207,3323.95,Dsb,temperate_forest
+Offenburg,Offenburg,48.4708,7.9408,Germany,DE,DEU,Baden-Württemberg,minor,62195.0,1276214401,Europe_Africa_MiddleEast,41.4,1197.1,73.89406392694065,12.561561643835615,2238.65,Csb,mediterranean_shrubland
+Sefrou,Sefrou,33.83,-4.83,Morocco,MA,MAR,Fès-Meknès,,86903.0,1504820285,Europe_Africa_MiddleEast,45.3,389.2,50.2412100456621,19.02975342465753,997.5,BSh,semi_arid_steppe
+Kičevo,Kicevo,41.5142,20.9631,North Macedonia,MK,MKD,Kičevo,admin,23428.0,1807895120,Europe_Africa_MiddleEast,47.5,916.3999999999999,74.22990867579908,15.871013698630136,2300.2000000000003,Csa,mediterranean_shrubland
+Felgueiras,Felgueiras,41.3667,-8.2,Portugal,PT,PRT,Porto,minor,58065.0,1620928002,Europe_Africa_MiddleEast,41.9,1811.9,77.77888127853882,15.671616438356162,1577.9499999999998,Csb,mediterranean_shrubland
+Bhāngar,Bhangar,22.58,88.42,India,IN,IND,West Bengal,,632107.0,1356177796,Asia_Oceania,32.0,1978.6999999999998,76.61232876712329,17.077260273972602,3.8499999999999943,Aw,tropical_seasonal_forest
+Kamirenjaku,Kamirenjaku,35.6836,139.5595,Japan,JP,JPN,Tōkyō,,194460.0,1392889022,Asia_Oceania,45.0,1457.6,71.40536529680365,15.182465753424658,1610.0,Cwa,temperate_forest
+Thessaloníki,Thessaloniki,40.6403,22.9356,Greece,GR,GRC,Kentrikí Makedonía,admin,802572.0,1300397999,Europe_Africa_MiddleEast,43.099999999999994,710.2,70.90787671232877,16.437589041095894,1327.3,Csa,mediterranean_shrubland
+El Pueblito,El Pueblito,20.48,-100.43,Mexico,MX,MEX,Querétaro,minor,115264.0,1484084843,Americas,32.099999999999994,442.49999999999994,55.480365296803654,22.865506849315068,287.75,BSh,semi_arid_steppe
+Mykolaiv,Mykolaiv,46.975,31.995,Ukraine,UA,UKR,Mykolaivska Oblast,admin,470011.0,1804398395,Europe_Africa_MiddleEast,44.9,539.4000000000001,71.91267123287672,13.740931506849314,2495.15,Csa,mediterranean_shrubland
+Sétif,Setif,36.19,5.41,Algeria,DZ,DZA,Sétif,admin,288461.0,1012981116,Europe_Africa_MiddleEast,44.5,397.29999999999995,56.03664383561644,18.351835616438358,1662.5,BSk,semi_arid_steppe
+Álimos,Alimos,37.9103,23.7236,Greece,GR,GRC,Attikí,minor,43174.0,1300088630,Europe_Africa_MiddleEast,39.1,425.5,67.07397260273973,17.744383561643836,820.8,BSh,mediterranean_shrubland
+La Lisa,La Lisa,23.0247,-82.4631,Cuba,CU,CUB,La Habana,,147415.0,1192000809,Americas,24.6,744.6,74.05947488584475,19.8981095890411,0.6000000000000014,Aw,mixed_grassland_woodland
+Pomezia,Pomezia,41.6693,12.5021,Italy,IT,ITA,Lazio,,64119.0,1380470415,Europe_Africa_MiddleEast,34.6,867.7,74.21974885844749,16.317890410958906,1116.3,Csa,mediterranean_shrubland
+Hamamatsu,Hamamatsu,34.7109,137.7262,Japan,JP,JPN,Shizuoka,,788211.0,1392174500,Asia_Oceania,40.9,2414.6,74.11609589041096,15.68408219178082,1485.0500000000002,Cwa,temperate_forest
+Hemel Hempstead,Hemel Hempstead,51.7526,-0.4692,United Kingdom,GB,GBR,Hertfordshire,,94932.0,1826374836,Europe_Africa_MiddleEast,34.8,877.3,81.83721461187214,11.081561643835617,2709.2,Cwb,temperate_forest
+Gorakhpur,Gorakhpur,26.7611,83.3667,India,IN,IND,Uttar Pradesh,,673446.0,1356190221,Asia_Oceania,36.7,1145.6,68.57785388127854,17.147315068493153,139.89999999999998,Cwa,subtropical_forest
+Ulsan,Ulsan,35.55,129.3167,"Korea, South",KR,KOR,Ulsan,admin,1127553.0,1410134602,Asia_Oceania,47.4,1433.3,70.67739726027398,15.240849315068493,2105.05,Cwa,temperate_forest
+St. Louis,St. Louis,38.6359,-90.2451,United States,US,USA,Missouri,,2129918.0,1840001651,Americas,49.1,1175.4,67.25673515981735,16.236602739726028,2082.7000000000003,Csa,mediterranean_shrubland
+Az̧ Z̧āhirīyah,Az Zahiriyah,31.4076,34.9723,West Bank,XW,XWB,,,41541.0,1934407195,Europe_Africa_MiddleEast,36.3,253.4,57.62899543378995,20.057260273972602,731.8,BSh,semi_arid_steppe
+Vezirköprü,Vezirkopru,41.1436,35.4547,Turkey,TR,TUR,Samsun,minor,95569.0,1792653075,Europe_Africa_MiddleEast,43.4,981.0,66.2615296803653,15.598191780821919,1765.85,Csa,mediterranean_shrubland
+Ölgiy,Olgiy,48.9656,89.9632,Mongolia,MN,MNG,Bayan-Ölgiy,admin,40564.0,1496290857,Asia_Oceania,62.7,272.29999999999995,49.204109589041096,16.16586301369863,6228.599999999999,BSk,boreal_forest
+Hòa Bình,Hoa Binh,20.8175,105.3375,Vietnam,VN,VNM,Hòa Bình,admin,121309.0,1704237072,Asia_Oceania,32.900000000000006,1614.9,81.08630136986301,14.687342465753424,92.30000000000001,Cwa,tropical_seasonal_forest
+Zama,Zama,35.4886,139.4076,Japan,JP,JPN,Kanagawa,,130753.0,1392313741,Asia_Oceania,40.5,1738.2,72.46552511415526,15.237616438356168,1563.5,Cwa,temperate_forest
+Xinyuan,Xinyuan,22.5149,120.447,Taiwan,TW,TWN,Pingtung,,31809.0,1158820437,Asia_Oceania,26.3,1842.0,78.89406392694065,18.063205479452055,14.749999999999998,Aw,tropical_seasonal_forest
+Camagüey,Camaguey,21.3786,-77.9186,Cuba,CU,CUB,Camagüey,admin,321992.0,1192667983,Americas,23.6,1129.1,77.62066210045663,19.98506849315068,0.0,Aw,subtropical_forest
+Feldkirch,Feldkirch,47.2381,9.5983,Austria,AT,AUT,Vorarlberg,,36708.0,1040999967,Europe_Africa_MiddleEast,47.2,2096.8,76.49463470319635,12.7666301369863,2641.6499999999996,Cfb,temperate_forest
+Caldas da Rainha,Caldas da Rainha,39.4069,-9.1363,Portugal,PT,PRT,Leiria,minor,51729.0,1620164622,Europe_Africa_MiddleEast,36.3,703.0999999999999,76.95844748858447,17.072,903.2,Csa,mediterranean_shrubland
+Ciudad de Ceuta,Ciudad de Ceuta,35.8867,-5.3,Spain,ES,ESP,Ceuta,,83595.0,1724324416,Europe_Africa_MiddleEast,26.200000000000003,478.1,78.2439497716895,18.1406301369863,454.05,BSh,mediterranean_shrubland
+Líšeň,Lisen,49.2075,16.6861,Czechia,CZ,CZE,Jihomoravský Kraj,,26266.0,1203926697,Europe_Africa_MiddleEast,43.3,752.2,73.74235159817351,12.108794520547947,2904.4,Csb,mediterranean_shrubland
+Quanzhou,Quanzhou,24.9139,118.5858,China,CN,CHN,Fujian,minor,8782285.0,1156829655,Asia_Oceania,37.4,1537.5,73.27009132420092,16.386739726027397,335.25,Cwa,tropical_seasonal_forest
+M.Ə. Rəsulzadə,M.A. Rasulzada,40.4344,49.8336,Azerbaijan,AZ,AZE,Bakı,,51800.0,1031204213,Europe_Africa_MiddleEast,40.5,253.89999999999998,71.78196347031964,15.24835616438356,1579.65,BSk,mixed_grassland_woodland
+Bayonne,Bayonne,43.4925,-1.4764,France,FR,FRA,Nouvelle-Aquitaine,minor,54306.0,1250223048,Europe_Africa_MiddleEast,40.0,1577.6999999999998,78.29531963470319,13.965205479452052,1376.5500000000002,Cfb,temperate_forest
+Ben Guerir,Ben Guerir,32.23,-7.95,Morocco,MA,MAR,Marrakech-Safi,,114872.0,1504909564,Europe_Africa_MiddleEast,43.5,151.3,56.49315068493151,20.17268493150685,504.9,BWh,semi_arid_steppe
+Pärnu,Parnu,58.3844,24.4989,Estonia,EE,EST,Pärnu,admin,41520.0,1233955054,Europe_Africa_MiddleEast,44.7,919.3,79.16404109589041,10.858136986301371,3950.55,Dsb,temperate_forest
+Tomakomai,Tomakomai,42.6341,141.6055,Japan,JP,JPN,Hokkaidō,,170223.0,1392999977,Asia_Oceania,49.4,1370.0,78.9958904109589,13.202986301369863,3620.6499999999996,Dfa,temperate_forest
+Surgut,Surgut,61.25,73.4333,Russia,RU,RUS,Khanty-Mansiyskiy Avtonomnyy Okrug-Yugra,minor,420347.0,1643007475,Asia_Oceania,74.80000000000001,507.20000000000005,77.35833333333333,9.97068493150685,6521.3,Dsb,tundra
+Oleśnica,Olesnica,51.2128,17.3831,Poland,PL,POL,Dolnośląskie,minor,35856.0,1616255385,Europe_Africa_MiddleEast,41.7,904.1,75.69246575342466,11.73221917808219,2879.15,Csb,mediterranean_shrubland
+Al Qanāţir al Khayrīyah,Al Qanatir al Khayriyah,30.1933,31.1369,Egypt,EG,EGY,Al Qalyūbīyah,,85958.0,1818522312,Europe_Africa_MiddleEast,39.9,26.599999999999998,50.96255707762557,20.071753424657533,205.75,BWh,desert
+Chenab Nagar,Chenab Nagar,31.75,72.9167,Pakistan,PK,PAK,Punjab,,70000.0,1586549514,Asia_Oceania,41.3,480.69999999999993,60.87374429223744,16.738849315068492,300.6,BSh,semi_arid_steppe
+Huwei,Huwei,23.72,120.435,Taiwan,TW,TWN,Yunlin,,71452.0,1158896051,Asia_Oceania,30.599999999999998,1974.2,77.27340182648402,18.05460273972603,74.0,Cwa,tropical_seasonal_forest
+Birāṭnagar,Biratnagar,26.4833,87.2833,Nepal,NP,NPL,Province Number One,admin,242548.0,1524520011,Asia_Oceania,29.9,1914.7,75.16883561643836,16.371808219178085,96.69999999999999,Csa,mediterranean_shrubland
+Khāsh,Khash,28.2211,61.2158,Iran,IR,IRN,Sīstān va Balūchestān,minor,56584.0,1364052913,Asia_Oceania,50.2,107.89999999999998,30.98824200913242,21.626520547945205,891.3000000000001,BWh,desert
+Sheffield,Sheffield,53.3808,-1.4703,United Kingdom,GB,GBR,Sheffield,,518090.0,1826289852,Europe_Africa_MiddleEast,34.5,989.9999999999999,80.73458904109589,10.456246575342467,2752.1499999999996,Csb,mediterranean_shrubland
+Saint-Maur-des-Fossés,Saint-Maur-des-Fosses,48.8025,2.4856,France,FR,FRA,Île-de-France,,76572.0,1250687119,Europe_Africa_MiddleEast,39.3,1029.1,76.50776255707763,12.227643835616439,2122.3,Cwb,temperate_forest
+Sint-Truiden,Sint-Truiden,50.8156,5.1868,Belgium,BE,BEL,Flanders,,40672.0,1056944500,Europe_Africa_MiddleEast,36.6,1075.4,78.18869863013698,11.676712328767124,2432.65,Cfb,temperate_forest
+Gibara,Gibara,21.1077,-76.1324,Cuba,CU,CUB,Holguín,minor,71126.0,1192391794,Americas,20.599999999999998,1147.8000000000002,77.17111872146118,20.09621917808219,0.0,Aw,subtropical_forest
+Novosibirsk,Novosibirsk,55.0333,82.9167,Russia,RU,RUS,Novosibirskaya Oblast’,admin,1637266.0,1643399240,Asia_Oceania,75.0,498.9,69.36415525114155,12.132739726027399,5547.35,Dsb,boreal_forest
+Ra’s al Khaymah,Ra's al Khaymah,25.7851,55.9479,United Arab Emirates,AE,ARE,Ra’s al Khaymah,admin,115949.0,1784053892,Europe_Africa_MiddleEast,32.1,68.0,50.00171232876713,20.762931506849316,10.149999999999999,Aw,desert
+‘Ayn al ‘Arab,`Ayn al `Arab,36.891,38.3536,Syria,SY,SYR,Ḩalab,minor,44821.0,1760764004,Europe_Africa_MiddleEast,49.599999999999994,486.5,51.87922374429224,18.610958904109587,1317.25,Csa,semi_arid_steppe
+San Francisco,San Francisco,37.7558,-122.4449,United States,US,USA,California,,3417736.0,1840021543,Americas,31.299999999999997,881.9,78.52248858447489,17.772328767123287,2131.0,Csb,mediterranean_shrubland
+Sīkar,Sikar,27.6119,75.1397,India,IN,IND,Rājasthān,,359293.0,1356163729,Asia_Oceania,40.4,479.79999999999995,52.776712328767125,18.404383561643836,195.80000000000004,BSh,semi_arid_steppe
+Komárno,Komarno,47.7633,18.1283,Slovakia,SK,SVK,Nitra,,31560.0,1703927453,Europe_Africa_MiddleEast,41.900000000000006,884.3,73.64155251141553,13.133095890410958,2389.6,Csa,mediterranean_shrubland
+Câmara de Lobos,Camara de Lobos,32.65,-16.9667,Portugal,PT,PRT,Madeira,,35666.0,1620560549,Europe_Africa_MiddleEast,26.6,932.3,76.7579908675799,17.692246575342466,208.50000000000003,Csa,mediterranean_shrubland
+Taganrog,Taganrog,47.2333,38.9,Russia,RU,RUS,Rostovskaya Oblast’,,240055.0,1643228316,Europe_Africa_MiddleEast,49.5,786.0,74.35947488584475,13.422712328767123,2711.45,Dsa,temperate_forest
+Richmond Hill,Richmond Hill,43.8667,-79.4333,Canada,CA,CAN,Ontario,,202022.0,1124364273,Americas,60.400000000000006,1047.7999999999997,73.38892694063927,13.91531506849315,3462.9,Dfb,temperate_forest
+Kanpur,Kanpur,24.285,72.6933,India,IN,IND,Gujarāt,,5230000.0,1356728485,Asia_Oceania,32.199999999999996,1066.8000000000002,57.57534246575342,19.007068493150683,18.599999999999998,Aw,subtropical_forest
+Tudela,Tudela,42.0653,-1.6067,Spain,ES,ESP,Navarre,,38903.0,1724338927,Europe_Africa_MiddleEast,45.5,426.79999999999995,63.49143835616438,16.21849315068493,1459.6,BSk,semi_arid_steppe
+Sumy,Sumy,50.9067,34.7992,Ukraine,UA,UKR,Sumska Oblast,admin,265758.0,1804489982,Europe_Africa_MiddleEast,50.3,809.1000000000001,73.99520547945205,12.059561643835616,3389.9000000000005,Dsb,temperate_forest
+Saanich,Saanich,48.484,-123.381,Canada,CA,CAN,British Columbia,,117735.0,1124000949,Americas,34.6,812.1,75.87602739726027,13.551972602739728,2691.2,Csb,mediterranean_shrubland
+La Roche-sur-Yon,La Roche-sur-Yon,46.6697,-1.4278,France,FR,FRA,Pays de la Loire,minor,54849.0,1250977109,Europe_Africa_MiddleEast,38.5,1065.3,77.79794520547945,13.446520547945203,1876.2999999999997,Csb,mediterranean_shrubland
+Jena,Jena,50.9272,11.5864,Germany,DE,DEU,Thuringia,minor,110791.0,1276659978,Europe_Africa_MiddleEast,41.800000000000004,767.5,74.9601598173516,11.673260273972602,2612.35,Csb,mediterranean_shrubland
+San Antonio,San Antonio,29.4632,-98.5238,United States,US,USA,Texas,,2096390.0,1840022220,Americas,41.4,878.0999999999999,64.08047945205479,17.913753424657536,535.55,Csa,mediterranean_shrubland
+Stargard Szczeciński,Stargard Szczecinski,53.3387,15.0448,Poland,PL,POL,Zachodniopomorskie,minor,67348.0,1616480646,Europe_Africa_MiddleEast,39.3,822.9000000000001,77.0041095890411,11.278438356164385,2944.8999999999996,Csb,mediterranean_shrubland
+Voluntari,Voluntari,44.4925,26.1914,Romania,RO,ROU,Bucureşti,,47366.0,1642832091,Europe_Africa_MiddleEast,46.4,554.0,69.50091324200913,14.565123287671234,2152.5,Csa,mediterranean_shrubland
+Chengdu,Chengdu,30.66,104.0633,China,CN,CHN,Sichuan,admin,20937757.0,1156421555,Asia_Oceania,41.199999999999996,931.6,71.48230593607306,11.719041095890413,1131.9,Cwa,subtropical_forest
+Paghmān,Paghman,34.5833,68.95,Afghanistan,AF,AFG,Kābul,,49157.0,1004474181,Asia_Oceania,50.8,615.2,47.62614155251141,20.328794520547945,3146.8500000000004,Dsb,mediterranean_shrubland
+Manfredonia,Manfredonia,41.6333,15.9167,Italy,IT,ITA,Puglia,,53902.0,1380398261,Europe_Africa_MiddleEast,43.400000000000006,605.3,68.06107305936074,16.139671232876715,1182.1499999999999,Csa,mediterranean_shrubland
+Berrouaghia,Berrouaghia,36.1333,2.9167,Algeria,DZ,DZA,Médéa,,118678.0,1012339303,Europe_Africa_MiddleEast,46.099999999999994,288.09999999999997,56.45627853881278,18.29117808219178,1494.25,BSk,semi_arid_steppe
+Almada,Almada,38.6803,-9.1583,Portugal,PT,PRT,Setúbal,minor,177238.0,1620388276,Europe_Africa_MiddleEast,35.8,462.5,73.18607305936074,17.659972602739728,769.6,Csa,mediterranean_shrubland
+Ongjang,Ongjang,37.9683,125.3894,"Korea, North",KP,PRK,Hwangnam,,69195.0,1408848418,Asia_Oceania,49.0,1367.4,76.2546803652968,14.38682191780822,2852.45,Dwa,temperate_forest
+Chita,Chita,52.0334,113.5009,Russia,RU,RUS,Zabaykal’skiy Kray,admin,337063.0,1643036673,Asia_Oceania,69.2,319.1,60.34703196347032,12.62813698630137,6413.700000000001,Dwb,boreal_forest
+Nassau,Nassau,25.0781,-77.3386,"Bahamas, The",BS,BHS,,primary,227940.0,1044318561,Americas,19.200000000000003,963.7,71.49897260273973,19.064301369863013,0.0,Aw,subtropical_forest
+Douar Olad. Salem,Douar Olad. Salem,32.8739,-8.8589,Morocco,MA,MAR,Casablanca-Settat,,27895.0,1504813232,Europe_Africa_MiddleEast,33.3,219.8,77.95616438356164,19.573013698630135,393.35,BSh,mixed_grassland_woodland
+San Nicolás de los Garza,San Nicolas de los Garza,25.7555,-100.2896,Mexico,MX,MEX,Nuevo León,minor,443273.0,1484264138,Americas,40.8,550.1,60.885502283105026,19.089150684931507,281.5,BSh,temperate_grassland
+Bratislava,Bratislava,48.1447,17.1128,Slovakia,SK,SVK,Bratislava,primary,480902.0,1703195001,Europe_Africa_MiddleEast,41.2,735.4,72.83276255707763,12.814794520547943,2484.2,Cfa,temperate_forest
+Al Majma‘ah,Al Majma`ah,25.9039,45.3456,Saudi Arabia,SA,SAU,Ar Riyāḑ,,47743.0,1682506946,Europe_Africa_MiddleEast,41.1,254.3,33.30388127853881,20.650904109589042,324.1,BWh,semi_arid_steppe
+Tonghae,Tonghae,37.5439,129.1069,"Korea, South",KR,KOR,Gangwon,,87724.0,1410110371,Asia_Oceania,49.2,1653.1999999999998,66.89189497716895,14.886082191780822,2231.05,Cwa,temperate_forest
+Daharki,Daharki,28.0503,69.6981,Pakistan,PK,PAK,Sindh,,90177.0,1586498575,Asia_Oceania,40.7,234.0,51.301712328767124,18.66402739726027,134.75,BWh,desert
+Pākdasht,Pakdasht,35.4786,51.6833,Iran,IR,IRN,Tehrān,minor,236319.0,1364370088,Europe_Africa_MiddleEast,48.0,237.00000000000003,35.93687214611872,18.998986301369865,1388.55,BSh,desert
+Dübendorf,Dubendorf,47.3981,8.6194,Switzerland,CH,CHE,Zürich,,28002.0,1756017706,Europe_Africa_MiddleEast,44.599999999999994,1390.3,77.62351598173515,12.79295890410959,2771.2,Cfb,temperate_forest
+Galway,Galway,53.2719,-9.0488,Ireland,IE,IRL,Galway,admin,83456.0,1372499968,Europe_Africa_MiddleEast,28.6,1749.0,82.7925799086758,9.659479452054795,2480.2,Cfb,temperate_forest
+Gummersbach,Gummersbach,51.0333,7.5667,Germany,DE,DEU,North Rhine-Westphalia,minor,51845.0,1276576027,Europe_Africa_MiddleEast,38.6,1699.6,81.47043378995434,11.20613698630137,2941.3999999999996,Cfb,temperate_forest
+Edremit,Edremit,39.5961,27.0244,Turkey,TR,TUR,Balıkesir,minor,24115.0,1792678708,Europe_Africa_MiddleEast,42.5,967.1,65.21723744292237,16.481506849315068,1242.4499999999998,Csa,mediterranean_shrubland
+Sidi Khaled,Sidi Khaled,34.3833,4.9833,Algeria,DZ,DZA,Biskra,,38987.0,1012596640,Europe_Africa_MiddleEast,50.6,81.5,37.21666666666667,19.327041095890408,665.4000000000001,BWh,desert
+Abbotsford,Abbotsford,49.05,-122.3167,Canada,CA,CAN,British Columbia,,153524.0,1124808029,Americas,41.2,1354.6999999999998,78.82340182648402,12.154931506849316,2844.65,Csb,mediterranean_shrubland
+Ejmiatsin,Ejmiatsin,40.1728,44.2925,Armenia,AM,ARM,Armavir,minor,46540.0,1051214432,Europe_Africa_MiddleEast,53.3,455.0,53.99805936073059,17.071287671232877,2186.95,Dsa,semi_arid_steppe
+Al ‘Āmirāt,Al `Amirat,23.5242,58.4989,Oman,OM,OMN,Masqaţ,,121103.0,1512675854,Europe_Africa_MiddleEast,30.700000000000003,57.599999999999994,53.041324200913245,20.90164383561644,1.3500000000000014,Aw,desert
+Schwerin,Schwerin,53.6289,11.415,Germany,DE,DEU,Mecklenburg-Western Pomerania,admin,98733.0,1276221707,Europe_Africa_MiddleEast,39.0,862.5,79.37043378995433,11.178027397260275,2901.7000000000003,Csb,mediterranean_shrubland
+Nicosia,Nicosia,35.1725,33.365,Cyprus,CY,CYP,Lefkosía,primary,256119.0,1196944155,Europe_Africa_MiddleEast,42.6,286.2,64.1283105022831,18.773369863013695,676.55,BSh,semi_arid_steppe
+Kennedy Town,Kennedy Town,22.28,114.125,Hong Kong,HK,HKG,,,54000.0,1344000050,Asia_Oceania,29.099999999999998,2054.2,82.137100456621,16.298191780821917,187.40000000000003,Cwa,tropical_rainforest
+Karlovac,Karlovac,45.4931,15.5558,Croatia,HR,HRV,Karlovačka Županija,,49377.0,1191999405,Europe_Africa_MiddleEast,44.5,1194.9,76.15856164383561,13.561589041095893,2107.95,Cfa,temperate_forest
+Grodzisk Mazowiecki,Grodzisk Mazowiecki,52.1089,20.625,Poland,PL,POL,Mazowieckie,minor,33708.0,1616204400,Europe_Africa_MiddleEast,44.400000000000006,739.2,74.72374429223744,11.676739726027398,2970.8,Csb,mediterranean_shrubland
+Navojoa,Navojoa,27.0817,-109.4456,Mexico,MX,MEX,Sonora,minor,120926.0,1484166303,Americas,40.6,199.0,52.37545662100457,21.19005479452055,84.35000000000002,BWh,desert
+Dirāi,Dirai,24.7883,91.3542,Bangladesh,BD,BGD,Sylhet,,22680.0,1050293603,Asia_Oceania,29.5,3404.7,80.06289954337899,15.644520547945206,11.350000000000001,Am,tropical_rainforest
+Lustenau,Lustenau,47.4271,9.6711,Austria,AT,AUT,Vorarlberg,,24603.0,1040745157,Europe_Africa_MiddleEast,38.900000000000006,2203.2000000000003,78.162100456621,12.64904109589041,2593.5,Cfb,temperate_forest
+Chak Jhumra,Chak Jhumra,31.5694,73.1839,Pakistan,PK,PAK,Punjab,,60131.0,1586091428,Asia_Oceania,42.699999999999996,591.7,61.757648401826486,16.825589041095892,310.4,BSh,mediterranean_shrubland
+Nakhodka,Nakhodka,42.8167,132.8833,Russia,RU,RUS,Primorskiy Kray,minor,133859.0,1643144321,Asia_Oceania,54.9,931.9000000000001,70.14942922374429,14.264027397260273,4349.25,Dsb,temperate_forest
+Yangzhou,Yangzhou,32.3912,119.4363,China,CN,CHN,Jiangsu,,4559797.0,1156818601,Asia_Oceania,43.4,1181.4,72.86244292237443,14.285397260273973,1647.0500000000002,Cwa,temperate_forest
+Speyer,Speyer,49.3166,8.4336,Germany,DE,DEU,Rhineland-Palatinate,minor,51203.0,1276684984,Europe_Africa_MiddleEast,41.6,851.0000000000001,74.00913242009132,12.284082191780824,2275.7,Csb,mediterranean_shrubland
+Zhengzhou,Zhengzhou,34.7492,113.6605,China,CN,CHN,Henan,admin,5621594.0,1156183137,Asia_Oceania,54.5,909.0,60.91118721461187,13.885260273972605,1826.9,Cwa,temperate_forest
+Pitou,Pitou,23.8775,120.4706,Taiwan,TW,TWN,Changhua,,28021.0,1158054057,Asia_Oceania,30.499999999999996,2033.0,77.69166666666666,18.02953424657534,82.3,Cwa,tropical_rainforest
+Kawashiri,Kawashiri,34.8794,135.4092,Japan,JP,JPN,Ōsaka,,152076.0,1392471189,Asia_Oceania,46.800000000000004,1497.4,75.1203196347032,15.328219178082195,1824.7999999999997,Cwa,temperate_forest
+‘Unayzah,`Unayzah,26.084,43.994,Saudi Arabia,SA,SAU,Al Qaşīm,,250000.0,1682546519,Europe_Africa_MiddleEast,41.6,261.50000000000006,33.53767123287671,20.453835616438354,309.55,BSh,semi_arid_steppe
+El Puerto de Santa María,El Puerto de Santa Maria,36.6015,-6.2381,Spain,ES,ESP,Andalusia,,89983.0,1724087455,Europe_Africa_MiddleEast,36.2,445.9,68.59178082191781,18.750356164383565,600.6,BSh,mediterranean_shrubland
+Vitry-sur-Seine,Vitry-sur-Seine,48.7875,2.3928,France,FR,FRA,Île-de-France,,93963.0,1250115605,Europe_Africa_MiddleEast,39.300000000000004,957.0,76.68470319634703,12.255424657534245,2139.35,Cwb,temperate_forest
+Venice,Venice,45.4397,12.3319,Italy,IT,ITA,Veneto,admin,250369.0,1380660414,Europe_Africa_MiddleEast,38.9,973.5999999999999,76.49109589041096,14.273945205479453,1932.1000000000004,Cwa,temperate_forest
+Ciudad Acuña,Ciudad Acuna,29.3188,-100.9465,Mexico,MX,MEX,Coahuila,minor,160225.0,1484828397,Americas,41.2,532.2,54.81369863013698,18.588657534246575,467.1,BSh,temperate_grassland
+Daegu,Daegu,35.8717,128.6017,"Korea, South",KR,KOR,Daegu,admin,2444412.0,1410095252,Asia_Oceania,51.6,1509.5,68.52762557077625,15.122191780821918,2089.25,Cwa,temperate_forest
+Semnān,Semnan,35.5833,53.3833,Iran,IR,IRN,Semnān,admin,185129.0,1364417512,Europe_Africa_MiddleEast,48.8,101.5,35.37168949771689,19.36013698630137,1550.35,BWk,desert
+Rotherham,Rotherham,53.43,-1.357,United Kingdom,GB,GBR,Rotherham,,109691.0,1826763937,Europe_Africa_MiddleEast,34.9,1003.0,80.337899543379,10.502958904109589,2746.4,Csb,mediterranean_shrubland
+Marhanets,Marhanets,47.648,34.6167,Ukraine,UA,UKR,Dnipropetrovska Oblast,minor,44980.0,1804303283,Europe_Africa_MiddleEast,47.4,731.3,72.53367579908675,13.559999999999999,2663.3999999999996,Csa,mediterranean_shrubland
+Vranje,Vranje,42.5542,21.8972,Serbia,RS,SRB,Pcinjski,admin,55214.0,1688474456,Europe_Africa_MiddleEast,45.900000000000006,791.2,75.7181506849315,15.31745205479452,2410.15,Csa,mediterranean_shrubland
+Hoorn,Hoorn,52.6425,5.0597,Netherlands,NL,NLD,Noord-Holland,minor,76074.0,1528487371,Europe_Africa_MiddleEast,35.699999999999996,1201.8,80.54543378995434,11.833671232876712,2479.4,Csb,mediterranean_shrubland
+Hassi Bahbah,Hassi Bahbah,35.0708,3.0297,Algeria,DZ,DZA,Djelfa,,86421.0,1012120396,Europe_Africa_MiddleEast,48.5,138.8,47.53025114155251,19.047287671232876,1403.05,BWk,desert
+Khānah Sūr,Khanah Sur,36.4731,41.6161,Iraq,IQ,IRQ,Nīnawá,,31161.0,1368503455,Europe_Africa_MiddleEast,49.300000000000004,312.7,42.859817351598174,18.501424657534248,1077.95,BSh,semi_arid_steppe
+Qarataū,Qaratau,43.1667,70.4667,Kazakhstan,KZ,KAZ,Zhambyl,minor,30204.0,1398932329,Asia_Oceania,70.9,496.8,55.468721461187215,16.01923287671233,2914.8,Dsa,semi_arid_steppe
+Keratsíni,Keratsini,37.9667,23.6167,Greece,GR,GRC,Attikí,minor,78474.0,1300341321,Europe_Africa_MiddleEast,44.300000000000004,411.1,63.06586757990868,17.363342465753423,812.6500000000001,BSh,semi_arid_steppe
+Queens,Queens,40.7498,-73.7976,United States,US,USA,New York,,2405464.0,1840034002,Americas,51.3,1519.8000000000002,72.20479452054795,14.976794520547944,2355.25,Cfa,temperate_forest
+Bourdoud,Bourdoud,34.5922,-4.5492,Morocco,MA,MAR,Fès-Meknès,,24823.0,1504015338,Europe_Africa_MiddleEast,46.3,377.19999999999993,56.074543378995436,18.971095890410957,828.1500000000001,BSh,semi_arid_steppe
+Farāh,Farah,32.3436,62.1194,Afghanistan,AF,AFG,Farāh,admin,54000.0,1004523791,Asia_Oceania,60.0,63.2,26.485730593607308,20.388904109589042,803.3,BWh,desert
+Lille,Lille,50.6319,3.0575,France,FR,FRA,Hauts-de-France,admin,1063491.0,1250071961,Europe_Africa_MiddleEast,37.2,1015.8000000000001,78.88219178082191,11.71476712328767,2336.5,Cwb,temperate_forest
+Gyumri,Gyumri,40.7833,43.8333,Armenia,AM,ARM,Shirak,admin,121976.0,1051341374,Europe_Africa_MiddleEast,55.3,582.8,66.9046803652968,17.08232876712329,3615.0,Dsa,mediterranean_shrubland
+Zhetisay,Zhetisay,40.7753,68.3272,Kazakhstan,KZ,KAZ,Türkistan,minor,36494.0,1398994827,Asia_Oceania,71.69999999999999,344.8,53.98413242009133,16.82295890410959,1999.3,Dsa,semi_arid_steppe
+Guadalupe,Guadalupe,25.6716,-100.2145,Mexico,MX,MEX,Nuevo León,minor,691931.0,1484002410,Americas,39.4,640.9000000000001,63.036872146118725,19.039917808219176,291.1,Csa,mediterranean_shrubland
+San Vicente de Baracaldo,San Vicente de Baracaldo,43.2972,-2.9917,Spain,ES,ESP,Basque Country,,102986.0,1724451934,Europe_Africa_MiddleEast,41.1,1398.0,78.72648401826484,13.641616438356166,1295.3500000000001,Csb,mediterranean_shrubland
+Brzeg,Brzeg,50.8667,17.4667,Poland,PL,POL,Opolskie,minor,34492.0,1616000502,Europe_Africa_MiddleEast,44.5,871.1,75.65958904109588,11.747808219178081,2798.5,Csb,mediterranean_shrubland
+Khawr Fakkān,Khawr Fakkan,25.3392,56.3561,United Arab Emirates,AE,ARE,Ash Shāriqah,,39151.0,1784935461,Europe_Africa_MiddleEast,31.099999999999998,113.89999999999999,56.954223744292236,20.236438356164385,3.1999999999999993,Aw,semi_arid_steppe
+Sarny,Sarny,51.3269,26.6331,Ukraine,UA,UKR,Rivnenska Oblast,minor,28626.0,1804767369,Europe_Africa_MiddleEast,45.1,746.9,75.64486301369863,11.690191780821918,3090.8999999999996,Csa,mediterranean_shrubland
+Gateshead,Gateshead,54.9556,-1.6,United Kingdom,GB,GBR,Gateshead,,120046.0,1826635849,Europe_Africa_MiddleEast,32.4,1107.6,81.37899543378995,10.237369863013699,2945.7000000000003,Cfb,temperate_forest
+Peristéri,Peristeri,38.0167,23.6833,Greece,GR,GRC,Attikí,minor,133630.0,1300302779,Europe_Africa_MiddleEast,44.699999999999996,561.4,63.93207762557078,17.6093698630137,999.2,Csa,mediterranean_shrubland
+Caltanissetta,Caltanissetta,37.4915,14.0624,Italy,IT,ITA,Sicilia,minor,58532.0,1380274368,Europe_Africa_MiddleEast,45.6,525.5999999999999,69.3980593607306,17.779616438356165,1639.7,Csa,mediterranean_shrubland
+Kerch,Kerch,45.3508,36.4686,Ukraine,UA,UKR,"Krym, Avtonomna Respublika",minor,149566.0,1804437456,Europe_Africa_MiddleEast,41.5,524.4000000000001,74.61278538812785,14.656931506849316,2156.7,Csa,mediterranean_shrubland
+Ashtown,Ashtown,53.3754,-6.3326,Ireland,IE,IRL,Dublin,,22740.0,1372691515,Europe_Africa_MiddleEast,29.400000000000002,1062.4,81.23139269406393,10.384904109589042,2576.6,Csb,mediterranean_shrubland
+Munch’ŏn,Munch'on,39.259,127.356,"Korea, North",KP,PRK,Kangwŏn,,122934.0,1408134393,Asia_Oceania,54.3,1246.9,68.19703196347032,14.400027397260274,2786.05,Dwa,temperate_forest
+Livorno,Livorno,43.55,10.3167,Italy,IT,ITA,Tuscany,minor,152914.0,1380159305,Europe_Africa_MiddleEast,36.5,1126.2,75.52214611872147,15.532438356164384,1284.3,Csa,mediterranean_shrubland
+Madīnat as Sādāt,Madinat as Sadat,30.4182,30.5747,Egypt,EG,EGY,Al Buḩayrah,,79000.0,1818951142,Europe_Africa_MiddleEast,37.7,16.199999999999996,56.42922374429224,20.652301369863014,274.55,BWh,semi_arid_steppe
+Samarkand,Samarkand,39.6547,66.9758,Uzbekistan,UZ,UZB,Samarqand,admin,546303.0,1860388706,Asia_Oceania,64.0,477.5,50.41689497716895,17.452931506849314,1851.5,Dsa,semi_arid_steppe
+Angren,Angren,41.0167,70.1333,Uzbekistan,UZ,UZB,Toshkent,,126962.0,1860045958,Asia_Oceania,56.4,577.6,43.64349315068493,17.28641095890411,2115.6,Dsa,mediterranean_shrubland
+Birkirkara,Birkirkara,35.9,14.4667,Malta,MT,MLT,Birkirkara,admin,24356.0,1470754290,Europe_Africa_MiddleEast,31.499999999999996,337.40000000000003,70.76563926940639,18.627835616438357,504.65,BSh,mixed_grassland_woodland
+Albufeira,Albufeira,37.0889,-8.2511,Portugal,PT,PRT,Faro,minor,44158.0,1620078404,Europe_Africa_MiddleEast,37.4,382.79999999999995,64.45856164383562,18.719342465753424,566.4,BSh,semi_arid_steppe
+St. Catharines,St. Catharines,43.1833,-79.2333,Canada,CA,CAN,Ontario,,242460.0,1124140229,Americas,46.099999999999994,1005.3,74.59018264840182,14.257479452054794,2933.1,Csa,mediterranean_shrubland
+Brunssum,Brunssum,50.95,5.9667,Netherlands,NL,NLD,Limburg,minor,27670.0,1528862260,Europe_Africa_MiddleEast,39.3,1149.0,77.48915525114155,11.57917808219178,2463.15,Cfb,temperate_forest
+Qingdao,Qingdao,36.1167,120.4,China,CN,CHN,Shandong,minor,10071722.0,1156112588,Asia_Oceania,47.4,760.0,68.31712328767124,15.51745205479452,2269.2,Cwa,mediterranean_shrubland
+Bahawalnagar,Bahawalnagar,29.9944,73.2536,Pakistan,PK,PAK,Punjab,minor,141935.0,1586152082,Asia_Oceania,40.9,320.8,60.837785388127855,17.756684931506847,280.7,BWh,semi_arid_steppe
+Koropí,Koropi,37.9,23.8733,Greece,GR,GRC,Attikí,minor,30817.0,1300178029,Europe_Africa_MiddleEast,43.1,462.4,65.99748858447488,17.87282191780822,993.8,BSh,mediterranean_shrubland
+El Puerto,El Puerto,39.6575,-0.22,Spain,ES,ESP,Valencia,,43663.0,1724846097,Europe_Africa_MiddleEast,35.300000000000004,284.6,63.12568493150685,17.409972602739725,798.7500000000001,BWh,semi_arid_steppe
+Munsan,Munsan,37.8529,126.7848,"Korea, South",KR,KOR,Gyeonggi,,28880.0,1410851571,Asia_Oceania,52.1,1465.6999999999998,71.71803652968036,14.191726027397259,2758.05,Dwa,temperate_forest
+Bhairāhawā,Bhairahawa,27.5,83.45,Nepal,NP,NPL,Lumbinī,minor,63483.0,1524444140,Asia_Oceania,37.1,1178.3,69.05342465753425,16.478,127.0,Csa,mediterranean_shrubland
+Basirpur,Basirpur,30.5806,73.8389,Pakistan,PK,PAK,Punjab,,65541.0,1586969136,Asia_Oceania,40.099999999999994,452.6,62.51632420091324,17.363698630136984,286.1,BSh,semi_arid_steppe
+Santa Lucía,Santa Lucia,21.0313,-75.9907,Cuba,CU,CUB,Holguín,minor,53408.0,1192060859,Americas,20.000000000000004,914.8000000000001,75.3912100456621,19.568164383561644,0.0,Aw,subtropical_forest
+Azrou,Azrou,33.4344,-5.2213,Morocco,MA,MAR,Fès-Meknès,,81350.0,1504585311,Europe_Africa_MiddleEast,49.2,437.8,51.209817351598176,19.666547945205476,1362.15,BSk,semi_arid_steppe
+Hammersmith,Hammersmith,51.4928,-0.2229,United Kingdom,GB,GBR,Hammersmith and Fulham,,95996.0,1826090130,Europe_Africa_MiddleEast,36.1,781.0,79.67385844748858,11.130630136986301,2408.4500000000003,Cfb,temperate_forest
+Weert,Weert,51.251,5.709,Netherlands,NL,NLD,Limburg,minor,50011.0,1528448216,Europe_Africa_MiddleEast,38.0,1050.8999999999999,77.75593607305936,11.506493150684932,2398.6,Cfb,temperate_forest
+Koprivnica,Koprivnica,46.15,16.8167,Croatia,HR,HRV,Koprivničko-Križevačka Županija,admin,22262.0,1191924250,Europe_Africa_MiddleEast,41.7,1053.9,76.09041095890412,13.482027397260273,2280.15,Cfa,temperate_forest
+Premnagar,Premnagar,30.3331,77.9608,India,IN,IND,Uttarākhand,,574840.0,1356476858,Asia_Oceania,33.800000000000004,1126.5,70.21324200913241,16.98167123287671,430.1499999999999,Csa,mediterranean_shrubland
+Wałbrzych,Walbrzych,50.7667,16.2833,Poland,PL,POL,Dolnośląskie,minor,104401.0,1616162263,Europe_Africa_MiddleEast,43.5,940.9000000000001,77.08824200913241,11.810027397260274,3265.7999999999997,Csb,mediterranean_shrubland
+Meskiana,Meskiana,35.6277,7.6669,Algeria,DZ,DZA,Oum el Bouaghi,,60000.0,1012831860,Europe_Africa_MiddleEast,46.8,366.0,53.695319634703196,18.52772602739726,1351.6999999999998,BSk,semi_arid_steppe
+El Paso,El Paso,31.8476,-106.43,United States,US,USA,Texas,,866309.0,1840023252,Americas,46.4,95.0,32.49566210045662,21.41432876712329,1210.9499999999998,BWh,desert
+Florida,Florida,21.5294,-78.2228,Cuba,CU,CUB,Camagüey,minor,71676.0,1192766774,Americas,24.7,1061.5,75.73835616438356,19.998986301369865,0.10000000000000142,Aw,subtropical_forest
+Kazanlak,Kazanlak,42.617,25.4,Bulgaria,BG,BGR,Stara Zagora,,63529.0,1100673552,Europe_Africa_MiddleEast,45.1,611.3,70.4189497716895,15.004438356164384,2133.45,Csa,mediterranean_shrubland

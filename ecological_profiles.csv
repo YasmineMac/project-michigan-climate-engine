@@ -1,0 +1,167 @@
+city,country,biome,latitude_band,coastal,forest_likelihood,agriculture_likelihood
+Istaravshan,Tajikistan,mediterranean_shrubland,temperate,False,20,95
+Shetou,Taiwan,tropical_rainforest,subtropical,True,95,70
+Ústí nad Labem,Czechia,mediterranean_shrubland,temperate,False,65,95
+Örebro,Sweden,temperate_forest,subpolar,False,95,75
+Maulavi Bāzār,Bangladesh,tropical_rainforest,subtropical,True,95,70
+Oshawa,Canada,temperate_forest,temperate,False,85,95
+Offenburg,Germany,mediterranean_shrubland,temperate,False,55,95
+Sefrou,Morocco,semi_arid_steppe,subtropical,False,0,80
+Kičevo,North Macedonia,mediterranean_shrubland,temperate,False,55,95
+Felgueiras,Portugal,mediterranean_shrubland,temperate,False,65,80
+Bhāngar,India,tropical_seasonal_forest,tropical,True,95,80
+Kamirenjaku,Japan,temperate_forest,temperate,False,85,80
+Thessaloníki,Greece,mediterranean_shrubland,temperate,False,55,95
+El Pueblito,Mexico,semi_arid_steppe,tropical,False,0,70
+Mykolaiv,Ukraine,mediterranean_shrubland,temperate,False,40,95
+Sétif,Algeria,semi_arid_steppe,temperate,False,0,80
+Álimos,Greece,mediterranean_shrubland,temperate,False,30,80
+La Lisa,Cuba,mixed_grassland_woodland,tropical,True,70,100
+Pomezia,Italy,mediterranean_shrubland,temperate,True,55,95
+Hamamatsu,Japan,temperate_forest,subtropical,False,85,70
+Hemel Hempstead,United Kingdom,temperate_forest,temperate,True,95,70
+Gorakhpur,India,subtropical_forest,subtropical,False,85,95
+Ulsan,"Korea, South",temperate_forest,temperate,False,85,80
+St. Louis,United States,mediterranean_shrubland,temperate,False,55,95
+Az̧ Z̧āhirīyah,West Bank,semi_arid_steppe,subtropical,False,0,50
+Vezirköprü,Turkey,mediterranean_shrubland,temperate,False,55,95
+Ölgiy,Mongolia,boreal_forest,temperate,False,10,20
+Hòa Bình,Vietnam,tropical_seasonal_forest,tropical,True,95,65
+Zama,Japan,temperate_forest,temperate,False,85,80
+Xinyuan,Taiwan,tropical_seasonal_forest,tropical,True,95,80
+Camagüey,Cuba,subtropical_forest,tropical,True,95,95
+Feldkirch,Austria,temperate_forest,temperate,False,95,70
+Caldas da Rainha,Portugal,mediterranean_shrubland,temperate,True,65,95
+Ciudad de Ceuta,Spain,mediterranean_shrubland,temperate,True,40,80
+Líšeň,Czechia,mediterranean_shrubland,temperate,False,55,95
+Quanzhou,China,tropical_seasonal_forest,subtropical,True,85,80
+M.Ə. Rəsulzadə,Azerbaijan,mixed_grassland_woodland,temperate,False,35,70
+Bayonne,France,temperate_forest,temperate,True,95,80
+Ben Guerir,Morocco,semi_arid_steppe,subtropical,False,0,50
+Pärnu,Estonia,temperate_forest,subpolar,True,95,75
+Tomakomai,Japan,temperate_forest,temperate,False,95,85
+Surgut,Russia,tundra,subpolar,False,5,45
+Oleśnica,Poland,mediterranean_shrubland,temperate,False,65,85
+Al Qanāţir al Khayrīyah,Egypt,desert,subtropical,False,0,25
+Chenab Nagar,Pakistan,semi_arid_steppe,subtropical,False,0,80
+Huwei,Taiwan,tropical_seasonal_forest,subtropical,True,95,80
+Birāṭnagar,Nepal,mediterranean_shrubland,subtropical,True,65,80
+Khāsh,Iran,desert,subtropical,False,0,0
+Sheffield,United Kingdom,mediterranean_shrubland,temperate,True,65,70
+Saint-Maur-des-Fossés,France,temperate_forest,temperate,False,95,95
+Sint-Truiden,Belgium,temperate_forest,temperate,True,95,85
+Gibara,Cuba,subtropical_forest,tropical,True,95,85
+Novosibirsk,Russia,boreal_forest,subpolar,False,40,40
+Ra’s al Khaymah,United Arab Emirates,desert,subtropical,False,0,25
+‘Ayn al ‘Arab,Syria,semi_arid_steppe,temperate,False,0,80
+San Francisco,United States,mediterranean_shrubland,temperate,True,65,95
+Sīkar,India,semi_arid_steppe,subtropical,False,0,80
+Komárno,Slovakia,mediterranean_shrubland,temperate,False,55,95
+Câmara de Lobos,Portugal,mediterranean_shrubland,subtropical,True,65,95
+Taganrog,Russia,temperate_forest,temperate,False,85,95
+Richmond Hill,Canada,temperate_forest,temperate,False,85,95
+Kanpur,India,subtropical_forest,subtropical,False,75,95
+Tudela,Spain,semi_arid_steppe,temperate,False,0,80
+Sumy,Ukraine,temperate_forest,temperate,False,85,95
+Saanich,Canada,mediterranean_shrubland,temperate,True,65,95
+La Roche-sur-Yon,France,mediterranean_shrubland,temperate,False,65,95
+Jena,Germany,mediterranean_shrubland,temperate,False,55,85
+San Antonio,United States,mediterranean_shrubland,subtropical,False,45,95
+Stargard Szczeciński,Poland,mediterranean_shrubland,temperate,False,65,85
+Voluntari,Romania,mediterranean_shrubland,temperate,False,40,95
+Chengdu,China,subtropical_forest,subtropical,False,85,85
+Paghmān,Afghanistan,mediterranean_shrubland,subtropical,False,20,85
+Manfredonia,Italy,mediterranean_shrubland,temperate,False,40,95
+Berrouaghia,Algeria,semi_arid_steppe,temperate,False,0,60
+Almada,Portugal,mediterranean_shrubland,temperate,True,30,80
+Ongjang,"Korea, North",temperate_forest,temperate,False,95,95
+Chita,Russia,boreal_forest,temperate,False,30,40
+Nassau,"Bahamas, The",subtropical_forest,subtropical,False,85,95
+Douar Olad. Salem,Morocco,mixed_grassland_woodland,subtropical,True,45,70
+San Nicolás de los Garza,Mexico,temperate_grassland,subtropical,False,30,100
+Bratislava,Slovakia,temperate_forest,temperate,False,85,95
+Al Majma‘ah,Saudi Arabia,semi_arid_steppe,subtropical,False,0,25
+Tonghae,"Korea, South",temperate_forest,temperate,False,85,80
+Daharki,Pakistan,desert,subtropical,False,0,35
+Pākdasht,Iran,desert,temperate,False,0,20
+Dübendorf,Switzerland,temperate_forest,temperate,False,95,95
+Galway,Ireland,temperate_forest,temperate,True,95,55
+Gummersbach,Germany,temperate_forest,temperate,True,95,55
+Edremit,Turkey,mediterranean_shrubland,temperate,False,55,95
+Sidi Khaled,Algeria,desert,subtropical,False,0,20
+Abbotsford,Canada,mediterranean_shrubland,temperate,True,65,95
+Ejmiatsin,Armenia,semi_arid_steppe,temperate,False,0,80
+Al ‘Āmirāt,Oman,desert,subtropical,False,0,25
+Schwerin,Germany,mediterranean_shrubland,temperate,True,65,85
+Nicosia,Cyprus,semi_arid_steppe,temperate,False,0,60
+Kennedy Town,Hong Kong,tropical_rainforest,tropical,True,95,55
+Karlovac,Croatia,temperate_forest,temperate,False,95,95
+Grodzisk Mazowiecki,Poland,mediterranean_shrubland,temperate,False,55,85
+Navojoa,Mexico,desert,subtropical,False,0,25
+Dirāi,Bangladesh,tropical_rainforest,subtropical,True,95,55
+Lustenau,Austria,temperate_forest,temperate,True,95,70
+Chak Jhumra,Pakistan,mediterranean_shrubland,subtropical,False,30,95
+Nakhodka,Russia,temperate_forest,temperate,False,85,85
+Yangzhou,China,temperate_forest,subtropical,False,85,95
+Speyer,Germany,mediterranean_shrubland,temperate,False,55,95
+Zhengzhou,China,temperate_forest,subtropical,False,75,95
+Pitou,Taiwan,tropical_rainforest,subtropical,True,95,70
+Kawashiri,Japan,temperate_forest,subtropical,False,95,80
+‘Unayzah,Saudi Arabia,semi_arid_steppe,subtropical,False,0,25
+El Puerto de Santa María,Spain,mediterranean_shrubland,temperate,False,30,80
+Vitry-sur-Seine,France,temperate_forest,temperate,False,95,95
+Venice,Italy,temperate_forest,temperate,False,95,95
+Ciudad Acuña,Mexico,temperate_grassland,subtropical,False,20,100
+Daegu,"Korea, South",temperate_forest,temperate,False,85,80
+Semnān,Iran,desert,temperate,False,0,20
+Rotherham,United Kingdom,mediterranean_shrubland,temperate,True,65,70
+Marhanets,Ukraine,mediterranean_shrubland,temperate,False,55,95
+Vranje,Serbia,mediterranean_shrubland,temperate,False,65,95
+Hoorn,Netherlands,mediterranean_shrubland,temperate,True,65,70
+Hassi Bahbah,Algeria,desert,temperate,False,0,35
+Khānah Sūr,Iraq,semi_arid_steppe,temperate,False,0,65
+Qarataū,Kazakhstan,semi_arid_steppe,temperate,False,0,80
+Keratsíni,Greece,semi_arid_steppe,temperate,False,0,80
+Queens,United States,temperate_forest,temperate,False,85,80
+Bourdoud,Morocco,semi_arid_steppe,subtropical,False,0,80
+Farāh,Afghanistan,desert,subtropical,False,0,0
+Lille,France,temperate_forest,temperate,True,95,85
+Gyumri,Armenia,mediterranean_shrubland,temperate,False,40,85
+Zhetisay,Kazakhstan,semi_arid_steppe,temperate,False,0,80
+Guadalupe,Mexico,mediterranean_shrubland,subtropical,False,30,95
+San Vicente de Baracaldo,Spain,mediterranean_shrubland,temperate,True,65,95
+Brzeg,Poland,mediterranean_shrubland,temperate,False,65,85
+Khawr Fakkān,United Arab Emirates,semi_arid_steppe,subtropical,False,0,50
+Sarny,Ukraine,mediterranean_shrubland,temperate,False,65,85
+Gateshead,United Kingdom,temperate_forest,temperate,True,95,70
+Peristéri,Greece,mediterranean_shrubland,temperate,False,30,95
+Caltanissetta,Italy,mediterranean_shrubland,temperate,False,40,95
+Kerch,Ukraine,mediterranean_shrubland,temperate,False,40,95
+Ashtown,Ireland,mediterranean_shrubland,temperate,True,65,70
+Munch’ŏn,"Korea, North",temperate_forest,temperate,False,85,95
+Livorno,Italy,mediterranean_shrubland,temperate,True,65,95
+Madīnat as Sādāt,Egypt,semi_arid_steppe,subtropical,False,0,50
+Samarkand,Uzbekistan,semi_arid_steppe,temperate,False,0,80
+Angren,Uzbekistan,mediterranean_shrubland,temperate,False,20,80
+Birkirkara,Malta,mixed_grassland_woodland,temperate,False,45,90
+Albufeira,Portugal,semi_arid_steppe,temperate,False,0,80
+St. Catharines,Canada,mediterranean_shrubland,temperate,False,55,95
+Brunssum,Netherlands,temperate_forest,temperate,False,95,85
+Qingdao,China,mediterranean_shrubland,temperate,False,55,95
+Bahawalnagar,Pakistan,semi_arid_steppe,subtropical,False,0,80
+Koropí,Greece,mediterranean_shrubland,temperate,False,30,80
+El Puerto,Spain,semi_arid_steppe,temperate,False,0,60
+Munsan,"Korea, South",temperate_forest,temperate,False,85,80
+Bhairāhawā,Nepal,mediterranean_shrubland,subtropical,False,55,95
+Basirpur,Pakistan,semi_arid_steppe,subtropical,False,0,80
+Santa Lucía,Cuba,subtropical_forest,tropical,True,95,95
+Azrou,Morocco,semi_arid_steppe,subtropical,False,0,80
+Hammersmith,United Kingdom,temperate_forest,temperate,True,95,85
+Weert,Netherlands,temperate_forest,temperate,True,95,85
+Koprivnica,Croatia,temperate_forest,temperate,False,95,95
+Premnagar,India,mediterranean_shrubland,subtropical,False,55,95
+Wałbrzych,Poland,mediterranean_shrubland,temperate,False,65,85
+Meskiana,Algeria,semi_arid_steppe,temperate,False,0,80
+El Paso,United States,desert,subtropical,False,0,0
+Florida,Cuba,subtropical_forest,tropical,True,95,95
+Kazanlak,Bulgaria,mediterranean_shrubland,temperate,False,40,95

@@ -1,0 +1,21 @@
+city,country,biome,forest_cover,stone_abundance,clay_abundance,agriculture_intensity,dominant_material
+
+Detroit,United States,temperate_forest,high,low,medium,high,timber
+
+Oshawa,Canada,temperate_forest,high,low,medium,medium,timber
+
+Hamamatsu,Japan,temperate_forest,high,medium,low,high,timber
+
+Thessaloniki,Greece,mediterranean,high,high,low,high,stone
+
+Kičevo,North Macedonia,temperate_forest,medium,high,medium,medium,stone_timber
+
+Queens,United States,temperate_forest,medium,low,high,low,brick_timber
+
+Örebro,Sweden,temperate_forest,high,low,medium,medium,timber
+
+Mykolaiv,Ukraine,temperate_grassland,low,medium,high,high,brick
+
+Taganrog,Russia,temperate_grassland,low,medium,high,high,brick_timber
+
+Ulsan,South Korea,temperate_forest,high,medium,low,high,timber
