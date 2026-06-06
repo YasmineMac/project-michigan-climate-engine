@@ -147,13 +147,49 @@ def remove_target_from_candidates(candidate_profiles, city_name, country_name):
     return candidate_profiles[~(same_city & same_country)].copy()
 
 
-def create_orange_csv(ranked_results):
+def create_target_export_row(target_profile):
     """
-    Prepare a simple, flat CSV for Orange.
+    Create the first CSV row for the selected target city.
+
+    The target is a perfect match with itself, so its rank is 0, similarity is
+    100, and all climate difference values are 0.
+    """
+    target_row = {
+        "rank": 0,
+        "target_city": target_profile["city"],
+        "target_country": target_profile["country"],
+        "city": target_profile["city"],
+        "country": target_profile["country"],
+        "region": "Target",
+        "lat": target_profile.get("lat"),
+        "lng": target_profile.get("lng"),
+        "population": target_profile.get("population"),
+        "similarity_score": 100,
+        "weighted_climate_difference": 0,
+        "climate_zone": target_profile.get("climate_zone"),
+        "target_climate_zone": target_profile.get("climate_zone"),
+        "biome": target_profile.get("biome"),
+        "target_biome": target_profile.get("biome"),
+    }
+
+    for column in CLIMATE_COLUMNS:
+        target_row[column] = target_profile[column]
+        target_row[f"{column}_difference"] = 0
+        target_row[f"{column}_weighted_difference"] = 0
+
+    return pd.DataFrame([target_row])
+
+
+def create_orange_csv(ranked_results, target_profile):
+    """
+    Prepare a simple, flat CSV for Orange with the target city first.
 
     Orange works best with plain column names, no index column, and regular
     numeric/text values.
     """
+    target_row = create_target_export_row(target_profile)
+    export_rows = pd.concat([target_row, ranked_results], ignore_index=True)
+
     preferred_columns = [
         "rank",
         "target_city",
@@ -176,10 +212,10 @@ def create_orange_csv(ranked_results):
     ]
     available_columns = [
         column for column in preferred_columns
-        if column in ranked_results.columns
+        if column in export_rows.columns
     ]
 
-    orange_ready = ranked_results[available_columns].copy()
+    orange_ready = export_rows[available_columns].copy()
 
     # Round numeric values to keep the downloaded file readable.
     numeric_columns = orange_ready.select_dtypes(include="number").columns
@@ -314,7 +350,7 @@ def main():
         size=30,
     )
 
-    csv_data = create_orange_csv(top_results)
+    csv_data = create_orange_csv(top_results, target_profile)
 
     st.download_button(
         label="Download CSV for Orange",
